@@ -1,0 +1,15 @@
+.notification-badge {
+  background-color: #dc3545; /* Bootstrap red */
+  color: white;
+  border-radius: 12px;
+  padding: 2px 7px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  position: relative;
+  top: -8px;
+  left: 5px;
+  min-width: 20px;
+  text-align: center;
+  display: inline-block;
+  line-height: 1.2;
+}

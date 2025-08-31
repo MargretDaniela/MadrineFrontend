@@ -1,0 +1,219 @@
+/* ✅ Container styling */
+.view-bookings-container {
+  background-color: #fffbea;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+  width: 100%;
+}
+
+/* ✅ Table structure */
+.bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+/* ✅ Table Head */
+.bookings-table thead {
+  background-color: #800000;
+  color: #fffbea;
+}
+
+/* ✅ Cell styling */
+.bookings-table th,
+.bookings-table td {
+  padding: 12px 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  vertical-align: middle;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ✅ Highlight every other row */
+.bookings-table tbody tr:nth-child(even) {
+  background-color: #fdf8ee;
+}
+
+.bookings-table tbody tr:hover {
+  background-color: #ffeaea;
+}
+
+/* ✅ Badge for status */
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  background-color: #800000;
+  color: #fffbea;
+  white-space: nowrap;
+}
+
+/* ✅ Long text fields: booking ID, email, contact */
+.bookings-table td.truncate-cell,
+.bookings-table td.booking-id,
+.bookings-table td.client {
+  max-width: 140px;
+  position: relative;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ✅ Hover full reveal */
+.bookings-table td.truncate-cell:hover,
+.bookings-table td.booking-id:hover,
+.bookings-table td.client:hover {
+  white-space: normal;
+  word-break: break-word;
+  background-color: #f3f3f3;
+}
+
+.bookings-table td.truncate-cell::after,
+.bookings-table td.booking-id::after,
+.bookings-table td.client::after {
+  content: attr(data-full);
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #fff;
+  color: #000;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  white-space: normal;
+  max-width: 300px;
+  z-index: 10;
+}
+
+.bookings-table td.truncate-cell:hover::after,
+.bookings-table td.booking-id:hover::after,
+.bookings-table td.client:hover::after {
+  display: block;
+}
+
+/* ✅ Delete form styling */
+.delete-booking-form {
+  background-color: #fffbea;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 25px;
+  width: 100%;
+  max-width: 100%;
+}
+
+.delete-booking-form h3 {
+  color: #800000;
+  margin-bottom: 15px;
+}
+
+.delete-booking-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background-color: white;
+  font-size: 14px;
+}
+
+.delete-booking-form button {
+  background-color: #800000;
+  color: #fffbea;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  width: 100%;
+}
+
+.delete-booking-form button:hover {
+  background-color: #a31a1a;
+}
+
+.success {
+  color: green;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* ✅ RESPONSIVENESS */
+@media (max-width: 1024px) {
+  .bookings-table th,
+  .bookings-table td {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .bookings-table td.truncate-cell,
+  .bookings-table td.booking-id,
+  .bookings-table td.client {
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .view-bookings-container {
+    padding: 20px;
+  }
+
+  .bookings-table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .bookings-table th,
+  .bookings-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .bookings-table td.truncate-cell,
+  .bookings-table td.booking-id,
+  .bookings-table td.client {
+    max-width: 100px;
+  }
+
+  .delete-booking-form input,
+  .delete-booking-form button {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bookings-table th,
+  .bookings-table td {
+    font-size: 11px;
+    padding: 6px;
+  }
+
+  .bookings-table td.truncate-cell,
+  .bookings-table td.booking-id,
+  .bookings-table td.client {
+    max-width: 80px;
+  }
+
+  .delete-booking-form {
+    padding: 15px;
+  }
+
+  .delete-booking-form h3 {
+    font-size: 16px;
+  }
+}

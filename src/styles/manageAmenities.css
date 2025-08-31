@@ -1,0 +1,48 @@
+.manage-amenities-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.create-form,
+.amenity-item {
+  background-color: #f9f9f9;
+  padding: 18px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+input,
+textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+button {
+  margin-right: 10px;
+  background-color: #800000;
+  color: white;
+  padding: 7px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* button:last-child {
+  background-color: #555;
+} */
+
+.error {
+  color: red;
+}
+select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}

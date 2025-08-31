@@ -1,0 +1,99 @@
+/* Container Styling */
+.container {
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 95%;
+  margin: auto;
+}
+
+/* Heading */
+.container h2 {
+  text-align: center;
+  color: #800000;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+/* Table Styling */
+.table {
+  width: 100%;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border-collapse: collapse;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+}
+
+.table thead {
+  background-color: #800000;
+  color: white;
+}
+
+.table th, .table td {
+  padding: 14px 16px;
+  vertical-align: middle;
+  text-align: left;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.table tbody tr:hover {
+  background-color: #f2f2f2;
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* Checkbox Alignment */
+input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: #800000;
+}
+
+/* Button Styling */
+.btn-danger {
+  background-color: #a00000;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: white;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.btn-danger:hover {
+  background-color: #cc0000;
+}
+
+/* Muted text for Super Admins */
+.text-muted {
+  font-style: italic;
+  color: #888;
+}
+
+/* Alert Styling */
+.alert {
+  max-width: 80%;
+  margin: 15px auto;
+  padding: 12px;
+  background-color: #fff3cd;
+  border-left: 5px solid #ffc107;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Responsive Enhancements */
+@media screen and (max-width: 768px) {
+  .table {
+    font-size: 0.9rem;
+  }
+
+  .table th,
+  .table td {
+    padding: 10px 12px;
+  }
+
+  .container {
+    padding: 20px 10px;
+  }
+}

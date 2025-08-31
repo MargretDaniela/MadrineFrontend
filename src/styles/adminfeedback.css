@@ -1,0 +1,66 @@
+.admin-feedback-page {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #f8f8f8;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.admin-feedback-page h2 {
+  text-align: center;
+  color: #800000;
+  margin-bottom: 20px;
+}
+
+.feedback-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color:linear-gradient(to right, #D6A083, #F3D4A0);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.feedback-table th,
+.feedback-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.feedback-table th {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.feedback-table td textarea {
+  width: 100%;
+  padding: 6px;
+  font-size: 14px;
+  resize: vertical;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.feedback-table button {
+  margin-top: 6px;
+  padding: 6px 12px;
+  background-color: #007bff; /* Blue */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.feedback-table button:hover {
+  background-color: #0056b3;
+}
+
+.feedback-table td span {
+  font-weight: bold;
+}
+
+.feedback-table td span[style*='green'] {
+  color: green;
+}

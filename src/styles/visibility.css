@@ -1,0 +1,68 @@
+/* Container styling */
+.unit-visibility-container {
+  background-color: linear-gradient(to right, #D6A083, #F3D4A0); /* soft cream background */
+  padding: 40px 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card styling */
+.availability-card {
+  background-color: #ffffff;
+  border: 2px solid #800000;
+  border-radius: 12px;
+  padding: 30px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+.availability-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Typography */
+.availability-card h3 {
+  color: #800000;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.availability-card  {
+  font-size:x-large;
+  margin: 10px 0;
+}
+
+/* Error message */
+.error-message {
+  background-color: #ffe6e6;
+  color: #800000;
+  padding: 15px 20px;
+  border: 1px solid #800000;
+  border-radius: 8px;
+  font-weight: bold;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Go back button */
+.back-btn {
+  background-color: #800000;
+  color: #fffbea;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.back-btn:hover {
+  background-color: #a31a1a;
+}

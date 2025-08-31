@@ -1,0 +1,194 @@
+/* Base layout container */
+.guest-info-admin {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* background-color: #f4f5f7;; */
+}
+
+/* Section heading */
+.guest-info-admin h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+/* Create form section */
+.create-guest-info-form {
+  background: #fdfdfd;;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  margin-bottom: 3rem;
+}
+
+.create-guest-info-form h4 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Input fields */
+.create-guest-info-form input[type="text"],
+.create-guest-info-form textarea {
+  width: 100%;
+  padding: 0.9rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  /* background-color: #f9f9f9; */
+  transition: border-color 0.3s;
+}
+
+.create-guest-info-form input:focus,
+.create-guest-info-form textarea:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* Create button */
+.create-guest-info-form button {
+  background-color: #007bff;
+  /* color: white; */
+  font-weight: bold;
+  padding: 0.7rem 1.4rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.create-guest-info-form button:hover {
+  background-color: #0056b3;
+}
+
+/* Error message */
+.error {
+  color: #dc3545;
+  margin-top: 1rem;
+}
+
+/* Guest Info List Section */
+.guest-info-list {
+  margin-top: 2rem;
+}
+
+.guest-info-list h4 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Individual guest info item */
+.guest-info-item {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Title and content display */
+.guest-info-item h5 {
+  font-size: 1.2rem;
+  color: #222;
+  margin-bottom: 0.5rem;
+}
+
+.guest-info-item p {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+/* Edit input and textarea */
+.guest-info-item input[type="text"],
+.guest-info-item textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #fefefe;
+}
+
+/* Action buttons */
+.guest-info-item button {
+  margin-right: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* Edit button */
+.guest-info-item button:nth-child(3) {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.guest-info-item button:nth-child(3):hover {
+  background-color: #e0a800;
+}
+
+/* Delete button */
+.guest-info-item button:nth-child(4),
+.guest-info-item .delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.guest-info-item button:nth-child(4):hover {
+  background-color: #c82333;
+}
+
+/* Save button */
+.guest-info-item button:nth-child(1) {
+  background-color: #28a745;
+  color: white;
+}
+
+.guest-info-item button:nth-child(1):hover {
+  background-color: #218838;
+}
+
+/* Cancel button */
+.guest-info-item button:nth-child(2) {
+  background-color: #6c757d;
+  color: white;
+}
+
+.guest-info-item button:nth-child(2):hover {
+  background-color: #5a6268;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .guest-info-admin {
+    padding: 1rem;
+  }
+
+  .create-guest-info-form {
+    padding: 1.2rem;
+  }
+
+  .guest-info-item {
+    padding: 1rem;
+  }
+
+  .guest-info-item button {
+    font-size: 0.85rem;
+    padding: 0.5rem 0.8rem;
+  }
+}

@@ -1,0 +1,116 @@
+/* NAVBAR STACKING */
+html, body {
+  margin: 0;
+  padding: 0;
+  /* height: 100%; */
+  
+}
+
+
+
+
+.fixed-navbar {
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-top {
+  top: 0;
+  height: 56px;
+}
+
+.navbar-bottom {
+  top: 0px; /* Stack right below the first navbar */
+  
+}
+
+/* Adjust margins so carousel/booking doesn't go under navbars */
+.carousel {
+  margin-top: 0px;
+  width: 100%; 
+}
+
+.booking-page {
+  margin-top: 112px;
+}
+
+/* Optional: spacing for nav links */
+.navbar .nav-link {
+  font-weight: 500;
+  margin: 0 0.8rem;
+}
+
+/* Flip the phone icon */
+.icon-flip {
+  transform: scaleX(-1);
+}
+.navbar + .navbar {
+  top: 0px; /* Push second navbar below the first */
+}
+
+.carousel-item,
+.landing-img {
+  height: 100vh;
+  width: 100%;
+  object-fit: cover;
+  object-position:center;
+}
+
+.landing-page .carousel {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  z-index: 0;
+  margin: 0;
+  padding: 0;
+}  
+
+.landing-page .carousel,
+.landing-page .carousel-inner,
+.landing-page .carousel-item {
+  width: 100vw;   /* full viewport width */
+  height: 100vh;  /* full viewport height */
+  margin: 0;
+  padding: 0;
+}
+
+/* Captions with background overlay */
+/* .carousel-caption {
+  position: absolute !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center !important;
+  width: 80%;
+  max-width: 600px;
+  z-index: 2;
+  margin: 0 auto;
+}
+
+.carousel-caption h2 {
+  font-size: 2.4rem;
+  font-weight: bold;
+  color: white;
+}
+
+.carousel-caption p {
+  font-size: 1.3rem; */
+  /* color: #f7e7a9;
+  font-style: italic;
+}*/
+
+.carousel,
+.carousel-item,
+.landing-img {
+  height: 100vh;
+  width:100%;
+}  
+
+/* .carousel {
+  margin-top: 112px; /* 56px (first navbar) + 56px (second navbar) */

@@ -1,0 +1,34 @@
+.audit-trail-page {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+  background: #f9f9f9;
+  border-radius: 10px;
+}
+
+.audit-trail-page h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.audit-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.audit-table th,
+.audit-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.audit-table th {
+  background-color: #800000;
+  color: white;
+}
+
+.audit-table tr:hover {
+  background-color: #f1f1f1;
+}

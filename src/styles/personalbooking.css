@@ -1,0 +1,113 @@
+.booking-details h3{
+  text-align: center;
+  font-style: oblique;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+.availability-info {
+  font-size: 13px;
+  color: gray;
+}
+
+
+
+.personal-bookings {
+  max-width: 700px;
+  margin: 4rem auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #D6A083, #F3D4A0);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.lookup-form input {
+  display: block;
+  width: 100%;
+  padding: 0.7rem;
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.lookup-form button {
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  background-color: maroon;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.booking-details p {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+.actions {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.actions button {
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.update-form {
+  margin-top: 1rem;
+  background: #f8f8f8;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.update-form input {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.6rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.inquiry-note {
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.95rem;
+}

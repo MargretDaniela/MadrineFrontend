@@ -1,0 +1,211 @@
+/* Sidebar container */
+.admin-sidebar {
+  background-color: #800000;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1000;
+  overflow-y: auto;
+  transition: width 0.3s ease-in-out;
+  width: 250px; /* Default desktop */
+}
+.sidebar-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 10px;
+  background-color: #800000; /* maroon color for branding, adjust as needed */
+  color: #fff;
+  text-align: center;
+  border-bottom: 1px solid #ccc;
+}
+
+/* Logo image */
+.sidebar-logo {
+  width: 80px;           /* initial logo width */
+  height: auto;          /* maintain aspect ratio */
+  margin-bottom: 10px;   /* space between logo and heading */
+  border-radius: 8px;    /* optional: rounded corners */
+}
+
+/* Heading inside sidebar */
+.sidebar-header h4 {
+  font-size: 1rem;       /* heading size */
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.admin-sidebar ul li a,
+.admin-sidebar ul li button {
+  display: flex;
+  align-items: center;
+}
+
+.admin-sidebar ul li a svg,
+.admin-sidebar ul li button svg {
+  font-size: 1.2rem;
+}
+
+
+
+/* Medium screens (tablet) */
+@media (max-width: 992px) {
+  .admin-sidebar {
+    width: 180px;
+  }
+
+  .admin-sidebar a {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+}
+
+/* Small screens (phones) */
+@media (max-width: 576px) {
+  .admin-sidebar {
+    width: 100px;
+    padding: 10px;
+  }
+
+  .admin-sidebar h4 {
+    font-size: 1rem;
+  }
+
+  .admin-sidebar a {
+    font-size: 0.75rem;
+    padding: 6px;
+  }
+
+  .admin-sidebar .btn {
+    font-size: 0.75rem;
+    padding: 6px 8px;
+  }
+}
+
+.sidebar-item-text {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+/* Sidebar heading */
+
+
+/* Sidebar links */
+.admin-sidebar ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.admin-sidebar li {
+  margin-bottom: 1rem;
+}
+
+.admin-sidebar a {
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  padding: 10px;
+  border-radius: 5px;
+  transition: background-color 0.2s ease-in-out;
+}
+
+
+/* Scrollbar styling (optional) */
+.admin-sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.admin-sidebar::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+
+
+.sidebar-logo {
+  width: 100px;
+  height: 50px;
+  margin-top: -25px;
+  object-fit: contain;
+}
+
+/* Logout button style */
+.logout-btn {
+  width: 100%;
+  background-color: #b30000;
+  color: white;
+  border: none;
+  padding: 12px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logout-btn:hover {
+  background-color: #800000;
+}
+
+.logout-btn svg {
+  margin-right: 8px;
+}
+
+/* Other sidebar-link styles (assuming you already have these) */
+.sidebar-link {
+  color: #ddd;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.sidebar-link:hover {
+  background-color: #660000;
+  color: white;
+}
+
+.sidebar-link.active {
+  background-color: #990000;
+  color: white;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .sidebar-header {
+    padding: 15px 5px;
+  }
+
+  .sidebar-logo {
+    width: 60px;          /* slightly smaller logo */
+  }
+
+  .sidebar-header h4 {
+    font-size: 0.9rem;    /* slightly smaller text */
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar-header {
+    padding: 10px 5px;
+  }
+
+  .sidebar-logo {
+    width: 50px;          /* mobile-friendly logo */
+  }
+
+  .sidebar-header h4 {
+    font-size: 0.8rem;    /* mobile-friendly heading */
+  }
+}

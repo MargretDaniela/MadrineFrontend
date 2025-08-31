@@ -1,0 +1,71 @@
+/* Client Landing Page */
+.landing-page-client {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full viewport height */
+}
+
+/* Carousel wrapper fills remaining space between navbar and footer */
+.carousel-wrapper {
+  flex: 1; /* grow to fill space */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-image {
+  width: 100%;
+  height: 100%; /* fill wrapper */
+  object-fit: cover; /* ensures image covers fully without distortion */
+}
+
+.carousel-caption-custom {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: center;
+  color: #fff;
+  background: rgba(0,0,0,0.35);
+  padding: 20px 30px;
+  border-radius: 10px;
+  max-width: 50%;
+  
+}
+
+.carousel-caption {
+    max-width: 600px;      /* adjust width as needed */
+    margin: 0 auto;         /* center horizontally */
+    background: rgba(0, 0, 0, 0.4); /* optional semi-transparent overlay */
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.carousel-caption-custom h2 {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.carousel-caption-custom p {
+  font-size: 20px;
+  margin: 10px 0 20px;
+  font-style: italic;
+  /* margin-top: 30px; */
+}
+
+.carousel-caption-custom .btn {
+  padding: 10px 25px;
+  font-size: 1rem;
+  border-radius: 5px;
+  margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .carousel-caption-custom h2 {
+    font-size: 1.5rem;
+  }
+  .carousel-caption-custom p {
+    font-size: 0.95rem;
+  }
+}

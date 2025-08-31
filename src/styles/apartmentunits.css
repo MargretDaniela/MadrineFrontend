@@ -1,0 +1,187 @@
+/* Container for all units */
+body{
+  background: linear-gradient(to right, #D6A083, #F3D4A0);
+}
+
+.units-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* Title styles */
+.units-title,
+.gallery-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  color: #800000; /* Dina Apartments maroon */
+}
+
+/* Error message */
+.alert {
+  color: #a94442;
+  background-color: #f2dede;
+  border-color: #ebccd1;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  border-radius: 5px;
+}
+
+/* Each unit card wrapper */
+.unit-wrapper {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto 6rem auto;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.unit-wrapper:hover {
+  transform: translateY(-10px);
+}
+
+/* Unit image */
+.unit-img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid #ddd;
+  border-radius: 12px 12px 0 0;
+}
+
+/* Floating card container */
+.floating-card {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 1.5rem 2rem;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+/* Show floating card when inView */
+.floating-card.show-card {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Left side of card (info) */
+.card-left {
+  flex: 1 1 35%;
+  padding-right: 1.5rem;
+  border-right: 1px solid #eee;
+  color: #800000;
+}
+
+.card-left h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.card-left p {
+  font-size: 1.1rem;
+  margin: 0.6rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+/* Right side of card (description + pricing) */
+.card-right {
+  flex: 1 1 60%;
+  padding-left: 1.5rem;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.card-right p {
+  margin: 0.8rem 0;
+  line-height: 1.4;
+}
+
+.book-btn {
+  display: inline-block;
+  margin-top: 1.2rem;
+  background-color: #800000;
+  color: #fff;
+  padding: 0.7rem 1.8rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.book-btn:hover {
+  background-color: #a33434;
+}
+
+/* Image gallery styles */
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  gap: 20px;
+  margin: 40px auto;
+  max-width: 1000px;
+  padding: 0 20px;
+}
+
+.image-gallery img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.image-gallery img:hover {
+  transform: scale(1.03);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .floating-card {
+    flex-direction: column;
+  }
+
+  .card-left,
+  .card-right {
+    flex: 1 1 100%;
+    padding: 0;
+    border: none;
+  }
+
+  .card-left {
+    margin-bottom: 1.5rem;
+  }
+
+  .unit-img {
+    height: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .units-title,
+  .gallery-title {
+    font-size: 2rem;
+  }
+
+  .book-btn {
+    padding: 0.6rem 1.4rem;
+    font-size: 1rem;
+  }
+}
+
+
